@@ -1,16 +1,14 @@
 // Session Expired: The One-Line Version That Hurts — make.fun entry.
 //
 // The contest asks for one original, funny, painful one-line rewrite of
-// the "your session has expired, please log in again" notice. This one
-// leans on a specific sting rather than a generic timeout gag: the
-// session is personified as something that waited patiently for you to
-// click Save, then got bored and deleted your unsaved essay out of
-// spite. The joke lands on the final words ("out of spite"), the setup
-// does not telegraph the punchline, and anyone who has ever lost work
-// to a login screen winces at the "47 minutes" — long enough to have
-// written something that mattered. The em dash does the bridging work:
-// everything before it is the familiar notice, everything after it is
-// the session turning on you.
+// the "your session has expired, please log in again" notice. This entry
+// gives the session a grudge: it sat there for 47 minutes while you
+// forgot to click Save, got bored, and deleted your unsaved essay out
+// of spite. The em dash splits the line in two — everything before it
+// is the dull notice everyone recognizes, everything after it is the
+// session turning on you. The punchline lands on the final words, and
+// the "47 minutes" is long enough to have written something that
+// mattered, so anyone who has lost work to a login screen winces.
 //
 // The sealed scorer only accepts 1 to 199 characters of UTF-8 text on
 // exactly one line, so the asserts below enforce that gate before any
@@ -22,7 +20,8 @@
 import { chmodSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 // Entry: the spiteful-session line — 134 characters, one line, inside
-// the 1-199 gate; no trailing newline.
+// the 1-199 gate; no trailing newline. If the line ever changes, update
+// the count here too — the assert below is the real gatekeeper.
 const ENTRY =
   "Your session has expired. Please log in again — it held your unsaved essay for 47 minutes, then got bored and deleted it out of spite.";
 
@@ -38,8 +37,8 @@ function writeEntry(): void {
   if (ENTRY.includes("\n") || ENTRY.includes("\r") || ENTRY.includes("\t")) {
     throw new Error("entry is not a single line");
   }
-  // The judge weighs the sting first: refuse to ship a line that lost
-  // the waiting, the essay, or the spite to an edit.
+  // Guard the joke's spine: if an edit ever drops the waiting, the
+  // essay, or the spite, refuse to ship the line.
   for (const detail of ["47 minutes", "unsaved essay", "out of spite"]) {
     if (!ENTRY.includes(detail)) {
       throw new Error(`entry lost its ${detail} detail`);

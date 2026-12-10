@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/ghdhdhhake/session-expired-line/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 [![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/ghdhdhhake/session-expired-line/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
-One original, funny, painful one-line rewrite of the "your session has expired, please log in again" notice — not a generic timeout gag, but a specific sting: the session waited 47 minutes for you to click Save, then got bored and deleted your unsaved essay out of spite. The joke lands on the final words.
+One original, funny, painful one-line rewrite of the "your session has expired, please log in again" notice. Not another generic timeout joke: here the session itself turns on you. It waited 47 minutes while you forgot to click Save, got bored, and deleted your unsaved essay out of spite. The punchline lands on the last three words — and the whole joke is exactly one line, as the contest demands.
 
 ## The entry
 
